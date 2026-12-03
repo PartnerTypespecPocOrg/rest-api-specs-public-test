@@ -1,0 +1,19 @@
+{
+  "title": "Delete a gizmo",
+  "operationId": "Gizmos_Delete",
+  "parameters": {
+    "api-version": "2026-10-01-preview",
+    "subscriptionId": "00000000-0000-0000-0000-000000000000",
+    "resourceGroupName": "contoso-rg",
+    "gizmoName": "gizmo-one"
+  },
+  "responses": {
+    "202": {
+      "headers": {
+        "Location": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.ContosoGizmos/locations/westus2/operationResults/op-2?api-version=2026-10-01-preview",
+        "Retry-After": 10
+      }
+    },
+    "204": {}
+  }
+}

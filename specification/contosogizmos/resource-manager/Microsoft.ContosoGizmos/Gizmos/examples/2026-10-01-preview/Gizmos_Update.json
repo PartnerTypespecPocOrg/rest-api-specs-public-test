@@ -1,0 +1,44 @@
+{
+  "title": "Update a gizmo",
+  "operationId": "Gizmos_Update",
+  "parameters": {
+    "api-version": "2026-10-01-preview",
+    "subscriptionId": "00000000-0000-0000-0000-000000000000",
+    "resourceGroupName": "contoso-rg",
+    "gizmoName": "gizmo-one",
+    "properties": {
+      "tags": {
+        "environment": "prod"
+      },
+      "properties": {
+        "capacity": 6
+      }
+    }
+  },
+  "responses": {
+    "200": {
+      "body": {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/contoso-rg/providers/Microsoft.ContosoGizmos/gizmos/gizmo-one",
+        "name": "gizmo-one",
+        "type": "Microsoft.ContosoGizmos/gizmos",
+        "location": "westus2",
+        "tags": {
+          "environment": "prod"
+        },
+        "properties": {
+          "displayName": "Contoso gizmo",
+          "capacity": 6,
+          "provisioningState": "Succeeded"
+        },
+        "systemData": {
+          "createdBy": "user@contoso.com",
+          "createdByType": "User",
+          "createdAt": "2026-10-01T00:00:00Z",
+          "lastModifiedBy": "user@contoso.com",
+          "lastModifiedByType": "User",
+          "lastModifiedAt": "2026-10-01T00:00:00Z"
+        }
+      }
+    }
+  }
+}

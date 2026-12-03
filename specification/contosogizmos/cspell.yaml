@@ -1,0 +1,8 @@
+# Spell checking words for the Contoso Gizmos service.
+import:
+  - ../../cspell.yaml
+words:
+  - armcontosogizmos
+  - contosogizmos
+  - gizmo
+  - gizmos
