@@ -1,0 +1,35 @@
+{
+  "title": "SaaSOperationGroup_ActivateResource_MaximumSet",
+  "operationId": "SaaSOperationGroup_ActivateResource",
+  "parameters": {
+    "api-version": "2026-12-08-preview",
+    "subscriptionId": "F968CF5A-11D8-4C32-B1E9-7F4F22199677",
+    "body": {
+      "saasGuid": "cm",
+      "publisherId": "bcggueawqpew"
+    }
+  },
+  "responses": {
+    "200": {
+      "body": {
+        "saasId": "zsfwjlpdzygfhpvaiddlglazuldiw",
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myResourceGroup/providers/Fabrikam.Lumen/workspaces/myWorkspace",
+        "name": "vkozzheqhrm",
+        "type": "wujptccssxcejfwrva",
+        "systemData": {
+          "createdBy": "yadqxdwaxbkfcferatzqurehmnhyg",
+          "createdByType": "User",
+          "createdAt": "2026-12-08T17:43:21.227Z",
+          "lastModifiedBy": "ycjniiemlgvlqqhdkwgvesqulpemec",
+          "lastModifiedByType": "User",
+          "lastModifiedAt": "2026-12-08T17:43:21.227Z"
+        }
+      }
+    },
+    "202": {
+      "headers": {
+        "location": "https://contoso.com/operationstatus"
+      }
+    }
+  }
+}
