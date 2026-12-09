@@ -1,0 +1,18 @@
+{
+  "title": "Workspaces_LatestLinkedSaaS_MaximumSet",
+  "operationId": "Workspaces_LatestLinkedSaaS",
+  "parameters": {
+    "api-version": "2026-12-08-preview",
+    "subscriptionId": "F968CF5A-11D8-4C32-B1E9-7F4F22199677",
+    "resourceGroupName": "rgopenapi",
+    "workspacename": "sampleValue"
+  },
+  "responses": {
+    "200": {
+      "body": {
+        "saaSResourceId": "ojketbfs",
+        "isHiddenSaaS": true
+      }
+    }
+  }
+}

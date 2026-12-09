@@ -1,0 +1,51 @@
+# NOTE: The SDK emitter blocks below start with the Azure SDK scaffolding "placeholder" values.
+# Replace every placeholder with your real SDK package names once you know them (SDK validation
+# flags placeholders). Never invent names; keep the placeholders until the names are agreed.
+# See: https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+emit:
+  - "@azure-tools/typespec-autorest"
+options:
+  "@azure-tools/typespec-autorest":
+    use-read-only-status-schema: true
+    emitter-output-dir: "{project-root}"
+    arm-types-dir: "{project-root}/../../../../common-types/resource-management"
+    emit-common-types-schema: "never"
+    output-file: "{version-status}/{version}/openapi.json"
+    examples-dir: "{project-root}/examples"
+  "@azure-tools/typespec-go":
+    service-dir: sdk/resourcemanager/lumen #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    emitter-output-dir: "{output-dir}/{service-dir}/armlumen" #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    module: "github.com/Azure/azure-sdk-for-go/{service-dir}/armlumen" #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    fix-const-stuttering: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    generate-samples: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    generate-fakes: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    head-as-boolean: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    inject-spans: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    flavor: azure #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+  "@azure-tools/typespec-python":
+    emitter-output-dir: "{output-dir}/{service-dir}/azure-mgmt-lumen" #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    namespace: azure.mgmt.lumen #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    generate-test: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    generate-sample: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    flavor: azure #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+  "@azure-typespec/http-client-csharp-mgmt":
+    emitter-output-dir: "{output-dir}/{service-dir}/{namespace}"
+    namespace: "Azure.ResourceManager.Lumen"
+  "@azure-tools/typespec-java":
+    emitter-output-dir: "{output-dir}/{service-dir}/azure-resourcemanager-lumen"
+    flavor: azure #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    namespace: com.azure.resourcemanager.lumen #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    service-name: FabrikamLumen #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+  "@azure-tools/typespec-ts":
+    emitter-output-dir: "{output-dir}/{service-dir}/arm-lumen" #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    flavor: azure #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    experimental-extensible-enums: true #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+    package-details: #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+      name: "@azure/arm-lumen" #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
+linter:
+  extends:
+    - "@azure-tools/typespec-azure-rulesets/resource-manager"
+    - "@azure-tools/typespec-azure-rulesets/client-sdk"
+parameters:
+  service-dir:
+    default: sdk/lumen #!!!IMPORTANT!!! To ensure the emitter correctly produces SDK, this configuration is added by Azure SDK Team. Some configurations use placeholder values. For modifications, please refer to https://github.com/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#sdktspconfigvalidation
