@@ -1,0 +1,43 @@
+{
+  "title": "Update Quasar storage tags",
+  "operationId": "QuasarStorages_Update",
+  "parameters": {
+    "api-version": "2026-12-10-preview",
+    "subscriptionId": "5ea97c86-f2aa-4caf-85aa-9d9eca24814a",
+    "resourceGroupName": "rg-quasar-prod",
+    "quasarStorageName": "quasar-storage-prod",
+    "properties": {
+      "tags": {
+        "key8009": "production"
+      }
+    }
+  },
+  "responses": {
+    "200": {
+      "body": {
+        "properties": {
+          "capacity": 256,
+          "marketplace": {
+            "saasResourceId": "/subscriptions/5ea97c86-f2aa-4caf-85aa-9d9eca24814a/resourceGroups/rg-quasar-prod/providers/Microsoft.SaaS/resources/quasar-production-plan"
+          },
+          "provisioningState": "Succeeded"
+        },
+        "tags": {
+          "key8828": "production"
+        },
+        "location": "eastus",
+        "id": "/subscriptions/5ea97c86-f2aa-4caf-85aa-9d9eca24814a/resourceGroups/rg-quasar-prod/providers/Contoso.Quasar/quasarStorages/quasar-storage-prod",
+        "name": "quasar-storage-prod",
+        "type": "Contoso.Quasar/quasarStorages",
+        "systemData": {
+          "createdBy": "operator@example.com",
+          "createdByType": "User",
+          "createdAt": "2026-12-10T06:00:00Z",
+          "lastModifiedBy": "operator@example.com",
+          "lastModifiedByType": "User",
+          "lastModifiedAt": "2026-12-10T06:00:00Z"
+        }
+      }
+    }
+  }
+}
