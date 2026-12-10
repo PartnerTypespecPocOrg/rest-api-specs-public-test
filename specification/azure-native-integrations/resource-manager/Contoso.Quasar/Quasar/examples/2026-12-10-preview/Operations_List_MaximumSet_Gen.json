@@ -1,0 +1,28 @@
+{
+  "title": "List provider operations",
+  "operationId": "Operations_List",
+  "parameters": {
+    "api-version": "2026-12-10-preview"
+  },
+  "responses": {
+    "200": {
+      "body": {
+        "value": [
+          {
+            "name": "Contoso.Quasar/quasarStorages/read",
+            "isDataAction": false,
+            "display": {
+              "provider": "Quasar",
+              "resource": "Quasar Storage",
+              "operation": "Get Quasar storage",
+              "description": "Get a Quasar storage resource."
+            },
+            "origin": "user",
+            "actionType": "Internal"
+          }
+        ],
+        "nextLink": "https://management.azure.com/providers/Contoso.Quasar/operations?api-version=2026-12-10-preview&%24skiptoken=page2"
+      }
+    }
+  }
+}

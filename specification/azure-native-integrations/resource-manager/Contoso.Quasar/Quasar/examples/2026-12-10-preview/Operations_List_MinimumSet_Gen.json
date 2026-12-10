@@ -1,0 +1,12 @@
+{
+  "title": "List provider operations (minimal response)",
+  "operationId": "Operations_List",
+  "parameters": {
+    "api-version": "2026-12-10-preview"
+  },
+  "responses": {
+    "200": {
+      "body": {}
+    }
+  }
+}

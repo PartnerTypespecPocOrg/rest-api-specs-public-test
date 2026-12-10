@@ -1,0 +1,18 @@
+{
+  "title": "Delete storage without canceling the SaaS subscription",
+  "operationId": "QuasarStorages_Delete",
+  "parameters": {
+    "api-version": "2026-12-10-preview",
+    "subscriptionId": "5ea97c86-f2aa-4caf-85aa-9d9eca24814a",
+    "resourceGroupName": "rg-quasar-prod",
+    "quasarStorageName": "quasar-storage-prod"
+  },
+  "responses": {
+    "202": {
+      "headers": {
+        "location": "https://management.azure.com/subscriptions/5ea97c86-f2aa-4caf-85aa-9d9eca24814a/providers/Contoso.Quasar/locations/eastus/operationResults/3ecb21a1-dd0a-46e4-b9f1-09e0bfdb9350?api-version=2026-12-10-preview"
+      }
+    },
+    "204": {}
+  }
+}
